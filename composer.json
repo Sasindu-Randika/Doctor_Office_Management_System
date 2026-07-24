@@ -1,0 +1,37 @@
+{
+    "name": "docmanage/doctor-office-management",
+    "description": "Doctor's Office Management System (DocManage) - A comprehensive PHP/MySQL system for managing medical practices",
+    "type": "project",
+    "version": "2.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "DocManage",
+            "email": "contact@docmanage.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "ext-fileinfo": "*"
+    },
+    "require-dev": {
+        "phpmailer/phpmailer": "^6.9",
+        "tecnickcom/tcpdf": "^6.6"
+    },
+    "suggest": {
+        "twilio/sdk": "For SMS notifications",
+        "google/apiclient": "For Google Calendar integration"
+    },
+    "autoload": {
+        "classmap": [
+            "services/"
+        ]
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "php migrate_passwords.php"
+        ]
+    }
+}

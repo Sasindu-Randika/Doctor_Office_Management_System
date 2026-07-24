@@ -1,0 +1,17 @@
+{
+    "files.associations": ["*.php"],
+    "diagnostics.undefinedFunction": false,
+    "diagnostics.undefinedMethod": false,
+    "diagnostics.undefinedClass": false,
+    "diagnostics.undefinedProperty": false,
+    "diagnostics.undefinedVariable": false,
+    "environment.phpVersion": "8.0",
+    "language": "en",
+    "completion.fullyQualifiedName": false,
+    "completion.useInternalIndexer": true,
+    "maxMemory": 4096,
+    "includePaths": [
+        "./services/",
+        "./includes/"
+    ]
+}
